@@ -35,6 +35,9 @@ After installation Octave requires loading the newly installed package. Run the 
 `heaviside()` - Heaviside step function. <br>
 `tripuls()`  - Sampled aperiodic triangle. <br>
 `rectpuls()`  - Sampled aperiodic rectangle. <br>
+`grid on`   - displays the major grid lines for the current axes returned by the gca command.<br>
+`length`  - Length of largest array dimension. <br>
+`trapz`  - Trapezoidal numerical integration. <br>
 `hold on`  - retains plots in the current axes so that new plots added to the axes do not delete existing plots. <br>
 `hold off`  - sets the hold state to off so that new plots added to the axes clear existing plots and reset all axes properties.<br>
 `plot()`  - 2-D line plot.<br>
