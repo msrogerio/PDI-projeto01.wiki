@@ -35,6 +35,7 @@ After installation Octave requires loading the newly installed package. Run the 
 `heaviside()` - Heaviside step function. <br>
 `tripuls()`  - Sampled aperiodic triangle. <br>
 `rectpuls()`  - Sampled aperiodic rectangle. <br>
+`diff`  - Differences and approximate derivatives. <br>
 `grid on`   - displays the major grid lines for the current axes returned by the gca command.<br>
 `length`  - Length of largest array dimension. <br>
 `trapz`  - Trapezoidal numerical integration. <br>
