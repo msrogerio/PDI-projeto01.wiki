@@ -45,6 +45,12 @@ After installation Octave requires loading the newly installed package. Run the 
 `legend()` - Add legend to axes.<br>
 `figure` - Create figure window.<br>
 
+### Useful commands:
+Launching Octave on the Mac termina <br>
+`octave --gui` <br>
+Generation of the html report: <br>
+`publish(“name_project.m”)`<br>
+
 --
 <br> 
 ### References
